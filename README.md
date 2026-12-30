@@ -199,7 +199,7 @@ The current connection settings are:
 <?php
 $servername = "localhost";
 $username = "root";
-$password = "PRANEETH@18";
+$password = your_password;
 $dbname = "club_management";
 
 $conn = new mysqli($servername, $username, $password, $dbname);
