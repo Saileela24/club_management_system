@@ -448,31 +448,7 @@ For production deployment, these protections should be added before public usage
 
 ---
 
-## Developer Notes
 
-This project is a good example of a small PHP CRUD-style application. It demonstrates:
-
-- role-based access patterns
-- server-side form handling
-- database-driven data processing
-- dashboard and chat-style UI implementation
-
-If you are customizing the project, recommended improvements include:
-
-- sanitize and validate inputs
-- hash passwords with `password_hash()`
-- use prepared statements everywhere
-- centralize repetitive SQL logic
-- improve session handling and admin protection
-- refactor large files into modular components
-
----
-
-## License
-
-This project is intended for educational and demonstration purposes only.
-
----
 
 ## Summary
 
